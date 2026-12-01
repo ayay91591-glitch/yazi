@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="牙子（袁铭鸿），独立音乐人、唱作人、吉他手。听他的歌，看看那些在舞台上的时刻。">
+<meta name="theme-color" content="#111310">
+<title>牙子 YAZI · 袁铭鸿</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="stage.css">
+<link rel="stylesheet" href="orbit.css">
+<link rel="stylesheet" href="pet.css">
+<link rel="stylesheet" href="film.css">
+<script src="catalog.js" defer></script>
+<script src="site.js" defer></script>
+<script src="orbit.js" defer></script>
+<script src="pet.js" defer></script>
+<script src="film.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="nav" id="top">
+  <a class="wordmark" href="#top" aria-label="牙子首页">YAZI<span>.</span></a>
+  <nav aria-label="主导航"><a href="#music">音乐</a><a href="#live">现场</a><a href="#lyrics">歌词影像</a><a href="#about">关于</a></nav>
+  <a class="booking" href="#contact">演出合作</a>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="name">
+  <div class="orbit-background" aria-hidden="true"></div>
+  <div class="orbit-ring" aria-hidden="true"></div>
+  <div class="orbit-photos" aria-label="演出照片，可拖动旋转">
+    <button type="button" data-photo="13" style="--x:28%;--y:65%"><img src="media/photo-13.webp" alt="舞台上的牙子与艺名灯幕"></button>
+    <button type="button" data-photo="03" style="--x:72%;--y:29%"><img src="media/photo-03.webp" alt="牙子黑白演出侧影"></button>
+    <button type="button" data-photo="18" style="--x:75%;--y:71%"><img src="media/photo-18.webp" alt="观众席的荧光棒"></button>
+    <button type="button" data-photo="06" style="--x:24%;--y:31%"><img src="media/photo-06.webp" alt="牙子在红色灯光下举起手机"></button>
+    <button type="button" data-photo="01" style="--x:13%;--y:52%"><img src="media/photo-01.webp" alt="牙子吉他弹唱"></button>
+    <button type="button" data-photo="07" style="--x:87%;--y:49%"><img src="media/photo-07.webp" alt="舞台屏幕上的老照片"></button>
+    <button type="button" data-photo="10" style="--x:40%;--y:18%"><img src="media/photo-10.webp" alt="蓝绿色侧光下的演出肖像"></button>
+    <button type="button" data-photo="12" style="--x:59%;--y:81%"><img src="media/photo-12.webp" alt="聚光灯下的牙子"></button>
+    <button type="button" data-photo="02" style="--x:45%;--y:84%"><img src="media/photo-02.webp" alt="牙子与乐队的舞台全景"></button>
+  </div>
+  <div class="hero-copy">
+    <p class="kicker">袁铭鸿 / 独立唱作人</p>
+    <h1 id="name">牙子<span>.</span></h1>
+    <div class="hero-actions"><a class="pill filled" href="#music">听我的歌</a><a class="pill" href="#live">看演出现场</a></div>
+  </div>
+  <div class="hero-index">
+    <div class="orbit-controls" role="group" aria-label="首屏照片环绕">
+      <button id="orbit-prev" type="button" aria-label="向左转动照片" hidden>‹</button>
+      <button id="orbit-toggle" type="button" hidden>暂停画面</button>
+      <button id="orbit-next" type="button" aria-label="向右转动照片" hidden>›</button>
+    </div>
+    <a class="hero-film-link" href="#lyrics">观看《繁星》歌词影像</a>
+  </div>
+</section>
+<section class="lyric-film section-pad" id="lyrics" aria-labelledby="lyrics-title">
+  <header class="film-header">
+    <div><p class="kicker">歌词影像</p><h2 id="lyrics-title">繁星<span>.</span></h2></div>
+    <a class="pill" href="https://music.163.com/song?id=1833149339" target="_blank" rel="noopener">听原曲</a>
+  </header>
+  <figure class="film-screen">
+    <video id="fanxing-film" controls playsinline preload="none" poster="media/fanxing.webp" width="1280" height="720" aria-label="繁星原唱歌词影像">
+      <source src="media/fanxing.mp4" type="video/mp4">
+    </video>
+    <button class="feature-play" id="play-fanxing" type="button" hidden><i aria-hidden="true"></i>播放原唱短片</button>
+  </figure>
+  <div class="film-caption"><blockquote>说着最动人的情话，却不是给你的</blockquote><p>词曲 · 袁铭鸿　/　原唱片段</p></div>
+</section>
+<section class="music section-pad" id="music">
+  <header class="section-head"><p class="kicker">DISCOGRAPHY</p><h2>音乐作品<span>.</span></h2></header>
+  <div class="music-layout">
+    <article class="album">
+      <img src="media/1994.jpg" width="500" height="500" alt="专辑《1994》封面" loading="lazy">
+      <div><p class="kicker">2018 / 专辑</p><h3>1994</h3><p>从出生到而立，写一路记得住的人和事。</p></div>
+    </article>
+    <div class="discography">
+      <div class="releases" aria-label="专辑时间线"><div><time>2016</time> 花</div><div><time>2018</time> 1994</div><div><time>2020</time> 狂欢</div></div>
+      <div class="filters" role="group" aria-label="筛选歌曲"><button aria-pressed="true" data-filter="featured">代表作</button><button aria-pressed="false" data-filter="album">《1994》</button><button aria-pressed="false" data-filter="all">全部曲目</button><button aria-pressed="false" data-filter="backing">伴奏</button></div>
+      <div class="track-tools"><label class="track-search"><span>搜索曲名</span><input id="track-search" type="search" placeholder="搜索全部已收录曲目" autocomplete="off"></label><label class="track-search"><span>按发行筛选</span><select id="release-select"><option value="">所有发行</option></select></label></div><p id="track-count" role="status"></p>
+      <ol id="tracks" class="tracks" aria-label="歌曲"></ol>
+      <noscript><p>1994、繁星、愚乐家、济南、姥姥说、妈妈、花、年华的记忆、把她还给黑夜，我去明天、你说、体会、简单的歌、老袁、不忙你说我在听、大瓦房、神仙、照片。</p></noscript>
+      <a class="platform" href="https://music.163.com/artist?id=1196079" target="_blank" rel="noopener">网易云音乐艺人页</a> <a class="platform" href="https://music.apple.com/us/artist/1759924837" target="_blank" rel="noopener">Apple Music 艺人页</a>
+    </div>
+  </div>
+</section>
+<section class="stage-intro section-pad" aria-labelledby="stage-title">
+  <div class="stage-copy"><p class="kicker">YAZI ON STAGE</p><h2 id="stage-title">灯亮以后<span>.</span></h2><p>从一把吉他，到整场大合唱。</p><a href="#live" class="pill">进入现场</a></div>
+  <figure class="stage-frame" aria-label="牙子演出照片轮播">
+    <div class="stage-images">
+      <img src="media/photo-13.webp" alt="牙子站在写着艺名的舞台屏幕前" loading="lazy">
+      <img src="media/photo-06.webp" alt="牙子举起手机记录观众" loading="lazy" hidden>
+      <img src="media/photo-04.webp" alt="蓝色灯光映亮舞台" loading="lazy" hidden>
+      <img src="media/photo-18.webp" alt="观众席举起荧光棒" loading="lazy" hidden>
+    </div>
+    <figcaption class="stage-controls"><button id="stage-prev" aria-label="上一张现场照片">‹</button><span id="stage-number">01 / 04</span><button id="stage-next" aria-label="下一张现场照片">›</button><button id="stage-pause" type="button">暂停</button></figcaption>
+  </figure>
+</section>
+<section class="live section-pad" id="live">
+  <header class="section-head"><p class="kicker">ON STAGE</p><h2>演出现场<span>.</span></h2></header>
+  <div class="live-feature">
+    <img src="media/photo-18.webp" alt="现场灯光穿过舞台，观众举着荧光棒" width="1800" height="1200" loading="lazy">
+    <button type="button" class="feature-play" data-video="9"><i aria-hidden="true"></i>播放现场</button>
+  </div>
+  <div class="video-head"><h3>现场录像</h3><div class="rail-controls"><button data-scroll="-1" aria-label="上一组录像">‹</button><button data-scroll="1" aria-label="下一组录像">›</button></div></div>
+  <div class="video-grid" id="videos" aria-label="现场录像列表" tabindex="0"></div>
+  <div class="video-head photo-head"><h3>现场照片</h3></div>
+  <div class="gallery" id="gallery"></div>
+  <button type="button" class="pill more" id="all-photos" aria-expanded="false" aria-controls="gallery">展开照片</button>
+</section>
+<section class="pet-section section-pad" id="stage-pet" aria-labelledby="pet-title">
+  <div class="pet-copy">
+    <p class="kicker">舞台牙子 / 桌宠</p>
+    <h2 id="pet-title">台下见<span>.</span></h2>
+    <p>舞台牙子，来跟你打个招呼。</p>
+    <div class="pet-actions" aria-label="桌宠动作" hidden>
+      <button type="button" class="pill" data-pet-action="waving">挥挥手</button>
+      <button type="button" class="pill" data-pet-action="jumping">跳一下</button>
+    </div>
+  </div>
+  <div class="pet-scene">
+    <span class="pet-shadow" aria-hidden="true"></span>
+    <div class="pet-sprite" role="img" aria-label="舞台牙子桌宠"></div>
+  </div>
+</section>
+<section class="about section-pad" id="about">
+  <div class="bio">
+    <img src="media/photo-17.webp" loading="lazy" alt="袁铭鸿黑白艺人照" width="960" height="1440">
+    <div><p class="kicker">ABOUT YAZI</p><h2>关于牙子<span>.</span></h2>
+      <p class="bio-intro">袁铭鸿，独立音乐人、唱作人、吉他手。</p>
+      <p>从 2016 年的《花》到《1994》和《狂欢》，他把成长里记得住的人和事写进歌里。代表作有《繁星》《年华的记忆》和《把她还给黑夜，我去明天》。</p>
+      <p>他带着作品登上个人巡演、音乐节和电影节舞台，演出从吉他弹唱延伸到乐队编制。</p>
+    </div>
+  </div>
+  <div class="archive">
+    <h3>演出档案</h3>
+    <div class="archive-row"><span>2026</span><div><b>厦门金鸡电影节</b><small>演出嘉宾 · 厦门</small></div></div>
+    <div class="archive-row"><span>2026.07.05</span><div><b>荆州古城音乐节</b><small>演出嘉宾 · 荆州</small></div></div>
+    <div class="archive-row"><span>2025.12</span><div><b>「你好少年」双城专场</b><small>厦门 · 12.20 / 武汉 · 12.27</small></div><button data-photo="15">看海报</button></div>
+    <div class="archive-row"><span>2025</span><div><b>厦门金鸡电影节</b><small>演出嘉宾 · 厦门</small></div></div>
+    <div class="archive-row"><span>2025</span><div><b>国际沙排音乐节</b><small>演出嘉宾 · 武汉</small></div></div>
+    <div class="archive-row"><span>2025</span><div><b>好爱音乐节</b><small>演出嘉宾 · 厦门</small></div></div>
+    <div class="archive-row"><span>2025</span><div><b>南京花溪谷音乐节 / 长沙杉杉奥莱音乐节</b><small>演出嘉宾</small></div></div>
+    <div class="archive-row"><span>2024.09.16</span><div><b>「三言两语」个人巡演</b><small>武汉 · 不晚 INtime 403 店</small></div><button data-photo="20">看海报</button></div>
+    <div class="archive-row"><span>2016–2026</span><div><b>百城百校音乐节巡回</b><small>固定嘉宾</small></div></div>
+  </div>
+</section>
+</main>
+<footer id="contact" class="section-pad">
+  <p class="kicker">BOOKING &amp; CONTACT</p><h2>演出合作<span>.</span></h2>
+  <p>专场、音乐节及商务合作</p>
+  <a class="pill filled" href="tel:+8613959281347">拨打合作电话</a>
+  <div class="footline"><span>牙子 · 袁铭鸿</span><a href="#top">回到顶部</a></div>
+</footer>
+<aside class="pet-dock" aria-label="常驻桌宠舞台牙子">
+  <div class="pet-dock-panel" id="pet-dock-panel" hidden>
+    <p>舞台牙子</p>
+    <button type="button" data-dock-action="jumping">跳一下</button>
+    <button type="button" id="pet-dock-motion">暂停待机</button>
+    <a href="#stage-pet">去桌宠舞台</a>
+  </div>
+  <button type="button" class="pet-dock-character" data-dock-action="waving" aria-label="让舞台牙子挥手"><span aria-hidden="true"></span></button>
+  <button type="button" id="pet-dock-menu" aria-label="桌宠设置" aria-expanded="false" aria-controls="pet-dock-panel">···</button>
+</aside>
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="viewer-bar"><h2 id="viewer-title">演出现场</h2><form method="dialog"><button autofocus aria-label="关闭">×</button></form></div>
+  <div id="viewer-content"></div>
+</dialog>
+</body>
+</html>

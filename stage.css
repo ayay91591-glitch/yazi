@@ -1,0 +1,34 @@
+:root{--signal:#dfff62;--night:#10120f;--accent:#5e6127;--cream:#eeeee2;--paper:#e2e3d5}
+.nav{background:var(--night);color:#f3f4e7;border-color:#ffffff28}.wordmark span,.nav a:hover{color:var(--signal)}
+.hero{background:#151713;color:#f4f3e7;min-height:clamp(610px,86svh,950px)}
+.hero-photo{inset:0;background:#151713;animation:stage-open 1.55s cubic-bezier(.2,.75,.3,1) both}
+.hero-photo img{object-position:center 44%;filter:contrast(1.09)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#10120ff0 0%,#10120f94 30%,transparent 72%),linear-gradient(0deg,#10120f 0%,transparent 32%);pointer-events:none}
+.hero-copy{padding-top:40px}.hero h1{font-size:clamp(118px,21vw,310px);margin:18px 0 5px;letter-spacing:-.11em}
+.hero h1 span,.stage-copy h2 span,.live h2 span{color:var(--signal)}
+.hero-latin{font:900 clamp(37px,8vw,118px)/1 system-ui,sans-serif;letter-spacing:-.075em;color:var(--signal)}
+.hero .pill,.stage-copy .pill{color:#f4f3e7}.hero .filled,.hero .pill:hover,.stage-copy .pill:hover{background:var(--signal);border-color:var(--signal);color:var(--night)}
+.hero-index{color:#e5e6d3;right:var(--gutter);justify-content:space-between;border-top:1px solid #ffffff42;padding-top:11px}
+@keyframes stage-open{from{opacity:.15;transform:scale(1.075)}to{opacity:1;transform:scale(1)}}
+.stage-intro{color:#f4f3e7;background:var(--night);display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);align-items:center;gap:clamp(20px,6vw,100px);border-top:1px solid #ffffff24}
+.stage-copy h2{font:900 clamp(45px,6.8vw,112px)/1.1 var(--serif);letter-spacing:-.08em;margin:11px 0 14px}
+.stage-copy p:not(.kicker){color:#c7c9b9;margin-bottom:22px}
+.stage-frame{position:relative;border:1px solid #ffffff3d;background:#171a15}
+.stage-images{height:clamp(250px,39vw,560px);overflow:hidden;position:relative}
+.stage-images img{width:100%;height:100%;object-fit:cover;object-position:center 49%}
+.stage-images img:nth-child(1){object-position:center 58%}.stage-images img:nth-child(2){object-position:center 39%}.stage-images img:nth-child(3){object-position:center 53%}
+.stage-images img.beat{animation:beat-in .36s cubic-bezier(.2,.7,.25,1) both}
+@keyframes beat-in{from{transform:translateY(2.6%) scale(1.065);opacity:.74}to{transform:none;opacity:1}}
+.stage-controls{min-height:50px;display:grid;grid-template-columns:44px 1fr 44px auto;align-items:center;font:13px ui-monospace,monospace;color:#e4e8cf}
+.stage-controls button{color:inherit;background:transparent;min-height:48px;padding:0 10px}.stage-controls button:hover{color:var(--signal)}.stage-controls button:nth-child(odd){font-size:23px}.stage-controls button:last-child{border-left:1px solid #ffffff32;font:14px system-ui,sans-serif}
+.track-search{display:grid;gap:4px;margin-top:12px;font-size:14px}.track-search input{font:inherit;width:100%;border:1px solid var(--line);padding:9px 12px;background:#ffffff5c;color:var(--ink);border-radius:0}
+#track-count{font-size:13px;color:#505447;min-height:22px;margin-top:7px}
+.live{background:#111512}.gallery button{aspect-ratio:4/5}.gallery button:nth-child(7n+1){grid-column:span 2;aspect-ratio:8/5}
+.about{background:#e0e2d5}footer{background:#cfd3be}
+@media(max-width:650px){.hero{min-height:620px;justify-content:flex-end;display:flex}.hero-photo{position:absolute;inset:0;height:auto}.hero-photo img{object-position:69% center}.hero::after{background:linear-gradient(0deg,#10120f 0%,#10120ffe 10%,#10120f50 47%,transparent 80%)}.hero-copy{padding-bottom:38px;padding-top:250px}.hero h1{font-size:clamp(102px,29vw,174px);margin:12px 0 0}.hero-latin{font-size:clamp(42px,12vw,69px)}.stage-intro{grid-template-columns:1fr}.stage-images{height:300px}.gallery button:nth-child(7n+1){aspect-ratio:1.5}}
+@media(prefers-reduced-motion:reduce){.stage-images img.beat{animation:none}}
+.stage-images img[hidden]{display:none}
+.track-search select{font:inherit;width:100%;border:1px solid var(--line);background:#ffffff5c;color:var(--ink);padding:9px 10px;border-radius:0}
+.tracks li{grid-template-columns:minmax(0,1fr) auto;gap:10px}
+.platform+.platform{margin-inline-start:14px}
+.tracks li{padding:6px 0}.tracks li small{display:block;font-size:13px;line-height:1.45;color:#54584d}.tracks li a{white-space:nowrap}.stage-number{font-variant-numeric:tabular-nums}
